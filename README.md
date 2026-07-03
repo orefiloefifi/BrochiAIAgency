@@ -31,7 +31,7 @@ npx serve .
 3. Go to the repo's **Settings → Pages**.
 4. Under **Source**, choose **Deploy from a branch**, pick `main` and
    `/ (root)`, then **Save**.
-5. Your site goes live at `https://<your-username>.github.io/<repo-name>/`
+5. Your site goes live at `https://orefiloefifi.github.io/BrochiAIAgency/`
    within a minute or two.
 
 ## 3. How leads reach you (no backend)
