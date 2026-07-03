@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Brochi — AI Integration, No-Code Development &amp; Cybersecurity Growth Agency</title>
+<meta name="description" content="Brochi is a technology growth agency specializing in AI integration, no-code web development, and cybersecurity lead generation for ambitious companies." />
+<meta name="theme-color" content="#06060a" />
+
+<!-- ============ SECURITY: Content Security Policy ============
+     Restricts which sources scripts, styles, fonts, frames and connections
+     can load from. Covers PayPal's SDK plus the supporting domains it
+     calls internally for fraud checks and payment processing. -->
+<meta http-equiv="Content-Security-Policy" content="
+  default-src 'self';
+  script-src 'self' https://www.paypal.com https://www.paypalobjects.com https://*.paypal.com;
+  style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+  font-src 'self' https://fonts.gstatic.com;
+  img-src 'self' data: https:;
+  connect-src 'self' https://www.paypal.com https://*.paypal.com https://www.paypalobjects.com;
+  frame-src https://www.paypal.com https://*.paypal.com;
+  object-src 'none';
+  base-uri 'self';
+  form-action 'self';
+  frame-ancestors 'self';
+  upgrade-insecure-requests;
+">
+<meta http-equiv="X-Content-Type-Options" content="nosniff" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Brochi — Tech &amp; AI Growth Agency" />
+<meta property="og:description" content="AI integration, no-code development and cybersecurity marketing for high-growth companies." />
+<meta property="og:type" content="website" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div id="preloader" aria-hidden="true">
+  <span class="preloader-mark">BROCHI</span>
+  <div class="preloader-bar"><span></span></div>
+</div>
+
+<!-- ============ CUSTOM CURSOR ============ -->
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#top" class="logo">Bro<span>chi</span></a>
+    <nav class="main-nav" id="mainNav" aria-label="Primary">
+      <a href="#work" data-nav>Work</a>
+      <a href="#services" data-nav>Services</a>
+      <a href="#pricing" data-nav>Pricing</a>
+      <a href="#testimonials" data-nav>Clients</a>
+      <a href="#contact" data-nav>Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn-ghost magnetic">Book a Call</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <canvas id="particleCanvas" aria-hidden="true"></canvas>
+    <div class="hero-glow hero-glow--purple"></div>
+    <div class="hero-glow hero-glow--gold"></div>
+
+    <div class="hero-inner">
+      <p class="eyebrow reveal-line">Technology growth agency</p>
+      <h1 class="hero-headline">
+        <span class="reveal-line">We engineer the</span>
+        <span class="reveal-line"><em>intelligence</em> behind</span>
+        <span class="reveal-line">high-growth companies.</span>
+      </h1>
+      <p class="hero-sub reveal-line">
+        Brochi builds custom AI systems, ships no-code products fast, and generates
+        pipeline for cybersecurity vendors who can't afford to look ordinary.
+      </p>
+      <div class="hero-cta reveal-line">
+        <a href="#contact" class="btn btn-primary magnetic">
+          <span>Book a Consultation</span>
+        </a>
+        <a href="#work" class="btn btn-outline magnetic">
+          <span>See Our Work</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>AI INTEGRATION</span><span>•</span>
+        <span>NO-CODE DEVELOPMENT</span><span>•</span>
+        <span>CYBERSECURITY MARKETING</span><span>•</span>
+        <span>AI INTEGRATION</span><span>•</span>
+        <span>NO-CODE DEVELOPMENT</span><span>•</span>
+        <span>CYBERSECURITY MARKETING</span><span>•</span>
+      </div>
+    </div>
+
+    <div class="scroll-cue" aria-hidden="true"><span></span></div>
+  </section>
+
+  <!-- ============ GALLERY / STORYTELLING ============ -->
+  <section class="gallery" id="work">
+    <div class="section-head container">
+      <p class="eyebrow reveal-up">Selected outcomes</p>
+      <h2 class="section-title reveal-up">Proof, not promises.</h2>
+    </div>
+
+    <div class="gallery-track" id="galleryTrack">
+      <article class="gallery-card tilt" style="--tint-a:#8b5cf6; --tint-b:#38bdf8;">
+        <div class="gallery-card-media"></div>
+        <div class="gallery-card-body">
+          <span class="tag">AI Integration</span>
+          <h3>Support inbox → 40% auto-resolved</h3>
+          <p>Deployed a fine-tuned assistant across a fintech's helpdesk, cutting first-response time from hours to seconds.</p>
+        </div>
+      </article>
+      <article class="gallery-card tilt" style="--tint-a:#38bdf8; --tint-b:#f3c969;">
+        <div class="gallery-card-media"></div>
+        <div class="gallery-card-body">
+          <span class="tag">No-Code Development</span>
+          <h3>Idea to live product in 9 days</h3>
+          <p>Shipped a marketplace MVP on Webflow + Bubble for a seed-stage startup ahead of their demo day.</p>
+        </div>
+      </article>
+      <article class="gallery-card tilt" style="--tint-a:#f3c969; --tint-b:#8b5cf6;">
+        <div class="gallery-card-media"></div>
+        <div class="gallery-card-body">
+          <span class="tag">Cybersecurity Marketing</span>
+          <h3>3.2x qualified pipeline in 6 weeks</h3>
+          <p>Built a full-funnel demand engine for a B2B data-privacy platform selling into enterprise security teams.</p>
+        </div>
+      </article>
+      <article class="gallery-card tilt" style="--tint-a:#8b5cf6; --tint-b:#f3c969;">
+        <div class="gallery-card-media"></div>
+        <div class="gallery-card-body">
+          <span class="tag">AI Integration</span>
+          <h3>Manual ops workflow, automated</h3>
+          <p>Replaced 14 hours/week of manual data entry with an internal AI tool wired into existing systems.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services" id="services">
+    <div class="section-head container">
+      <p class="eyebrow reveal-up">What we do</p>
+      <h2 class="section-title reveal-up">Three disciplines. One growth engine.</h2>
+    </div>
+
+    <div class="services-grid container">
+      <article class="service-card reveal-up">
+        <div class="service-icon" data-icon="ai">
+          <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="6"/><path d="M24 4v10M24 34v10M4 24h10M34 24h10M10 10l7 7M31 31l7 7M38 10l-7 7M17 31l-7 7"/></svg>
+        </div>
+        <h3>AI Integration Agency</h3>
+        <p>Custom chatbots, automated workflows and internal AI tools that plug directly into how traditional businesses already operate — no rip-and-replace required.</p>
+        <ul class="service-list">
+          <li>Customer-facing AI assistants</li>
+          <li>Internal workflow automation</li>
+          <li>Data pipelines &amp; AI tooling</li>
+        </ul>
+      </article>
+
+      <article class="service-card reveal-up">
+        <div class="service-icon" data-icon="nocode">
+          <svg viewBox="0 0 48 48" fill="none"><rect x="6" y="6" width="16" height="16" rx="3"/><rect x="26" y="6" width="16" height="16" rx="3"/><rect x="6" y="26" width="16" height="16" rx="3"/><rect x="26" y="26" width="16" height="16" rx="3"/></svg>
+        </div>
+        <h3>No-Code Web Development</h3>
+        <p>Fast, functional apps and sites built in Webflow, Framer and Bubble — engineered for startups that need to launch and iterate, not wait on a dev backlog.</p>
+        <ul class="service-list">
+          <li>Marketing sites &amp; landing pages</li>
+          <li>MVP &amp; internal tool builds</li>
+          <li>Design systems in Webflow/Framer</li>
+        </ul>
+      </article>
+
+      <article class="service-card reveal-up">
+        <div class="service-icon" data-icon="shield">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M24 4l16 6v12c0 11-7 18-16 22C15 40 8 33 8 22V10l16-6z"/><path d="M17 24l5 5 10-10"/></svg>
+        </div>
+        <h3>Cybersecurity Marketing</h3>
+        <p>Specialized lead generation for complex B2B data-privacy and security software companies — built by people who understand the buying committee.</p>
+        <ul class="service-list">
+          <li>ABM &amp; enterprise demand gen</li>
+          <li>Technical content that converts</li>
+          <li>Pipeline reporting &amp; attribution</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ PORTFOLIO / MASONRY ============ -->
+  <section class="portfolio" id="portfolio">
+    <div class="section-head container">
+      <p class="eyebrow reveal-up">Case studies</p>
+      <h2 class="section-title reveal-up">Work worth stealing ideas from.</h2>
+    </div>
+
+    <div class="masonry container">
+      <article class="masonry-item large tilt">
+        <div class="masonry-media"></div>
+        <div class="masonry-overlay">
+          <span class="tag">AI Integration</span>
+          <h3>Northline Bank — AI helpdesk</h3>
+          <p>An always-on assistant handling 4,000+ conversations a month.</p>
+        </div>
+      </article>
+      <article class="masonry-item tilt">
+        <div class="masonry-media"></div>
+        <div class="masonry-overlay">
+          <span class="tag">No-Code</span>
+          <h3>Fielda — marketplace MVP</h3>
+        </div>
+      </article>
+      <article class="masonry-item tilt">
+        <div class="masonry-media"></div>
+        <div class="masonry-overlay">
+          <span class="tag">Cybersecurity</span>
+          <h3>Vaultwatch — pipeline engine</h3>
+        </div>
+      </article>
+      <article class="masonry-item wide tilt">
+        <div class="masonry-media"></div>
+        <div class="masonry-overlay">
+          <span class="tag">AI Integration</span>
+          <h3>Orbis Logistics — routing automation</h3>
+          <p>Cut manual dispatch time by 70% with a custom internal AI tool.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="testimonials" id="testimonials">
+    <div class="section-head container">
+      <p class="eyebrow reveal-up">Client word</p>
+      <h2 class="section-title reveal-up">They hired an agency. They kept a partner.</h2>
+    </div>
+
+    <div class="marquee-wrap">
+      <div class="marquee-row" id="marqueeRow1">
+        <blockquote class="testimonial-card"><p>"Brochi's AI assistant paid for itself in the first month."</p><footer><span class="avatar" style="--c:#8b5cf6">NR</span> Naledi R. — Northline Bank</footer></blockquote>
+        <blockquote class="testimonial-card"><p>"They shipped our MVP faster than our last dev team scoped it."</p><footer><span class="avatar" style="--c:#38bdf8">TK</span> Thabo K. — Fielda</footer></blockquote>
+        <blockquote class="testimonial-card"><p>"Finally an agency that understands the security buyer."</p><footer><span class="avatar" style="--c:#f3c969">SM</span> Sarah M. — Vaultwatch</footer></blockquote>
+        <blockquote class="testimonial-card"><p>"Our dispatch team got 10 hours a week back."</p><footer><span class="avatar" style="--c:#8b5cf6">JD</span> James D. — Orbis Logistics</footer></blockquote>
+        <blockquote class="testimonial-card"><p>"Brochi's AI assistant paid for itself in the first month."</p><footer><span class="avatar" style="--c:#8b5cf6">NR</span> Naledi R. — Northline Bank</footer></blockquote>
+        <blockquote class="testimonial-card"><p>"They shipped our MVP faster than our last dev team scoped it."</p><footer><span class="avatar" style="--c:#38bdf8">TK</span> Thabo K. — Fielda</footer></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRICING / MONETIZATION ============ -->
+  <section class="pricing" id="pricing">
+    <div class="section-head container">
+      <p class="eyebrow reveal-up">Plans</p>
+      <h2 class="section-title reveal-up">Monthly partnerships, not one-off projects.</h2>
+      <p class="section-sub reveal-up">Every plan is billed monthly and can be cancelled anytime. Choose the tier that matches where you are.</p>
+    </div>
+
+    <div class="pricing-grid container">
+
+      <article class="pricing-card reveal-up">
+        <h3>Starter</h3>
+        <p class="price"><span>$490</span>/mo</p>
+        <p class="pricing-desc">For teams testing a single AI or no-code workflow.</p>
+        <ul>
+          <li>1 active workflow or build</li>
+          <li>No-code site or internal tool</li>
+          <li>Async support, 48h response</li>
+          <li>Monthly strategy check-in</li>
+        </ul>
+        <div class="pricing-actions">
+          <div class="paypal-btn" data-plan="starter" data-amount="490.00"></div>
+        </div>
+      </article>
+
+      <article class="pricing-card pricing-card--highlight reveal-up">
+        <span class="pricing-badge">Most popular</span>
+        <h3>Growth</h3>
+        <p class="price"><span>$1,250</span>/mo</p>
+        <p class="pricing-desc">For companies scaling AI integration or demand generation.</p>
+        <ul>
+          <li>Up to 3 active workflows/builds</li>
+          <li>Dedicated AI or growth lead</li>
+          <li>Weekly reporting &amp; iteration</li>
+          <li>Priority support, 24h response</li>
+        </ul>
+        <div class="pricing-actions">
+          <div class="paypal-btn" data-plan="growth" data-amount="1250.00"></div>
+        </div>
+      </article>
+
+      <article class="pricing-card reveal-up">
+        <h3>Enterprise</h3>
+        <p class="price"><span>$3,200</span>/mo</p>
+        <p class="pricing-desc">Full-stack AI, no-code and cybersecurity demand generation.</p>
+        <ul>
+          <li>Unlimited active engagements</li>
+          <li>Cross-functional pod (AI + dev + growth)</li>
+          <li>Custom SLAs &amp; security review</li>
+          <li>Dedicated account director</li>
+        </ul>
+        <div class="pricing-actions">
+          <div class="paypal-btn" data-plan="enterprise" data-amount="3200.00"></div>
+        </div>
+      </article>
+
+    </div>
+    <p class="pricing-note container">Payments are processed securely by PayPal. Brochi never sees or stores your card details.</p>
+  </section>
+
+  <!-- ============ LEAD GEN / BOOKING FORM ============ -->
+  <section class="contact" id="contact">
+    <div class="contact-grid container">
+      <div class="contact-copy reveal-up">
+        <p class="eyebrow">Start a project</p>
+        <h2 class="section-title">Tell us what you're building.</h2>
+        <p>Book a free 20-minute consultation. We'll reply within one business day.</p>
+        <a class="contact-email" href="mailto:brochiagen@gmail.com">brochiagen@gmail.com</a>
+      </div>
+
+      <form class="contact-form reveal-up" id="leadForm" novalidate>
+        <!-- honeypot field: hidden from real users, catches basic bots -->
+        <div class="hp-field" aria-hidden="true">
+          <label for="company_website">Leave this field empty</label>
+          <input type="text" id="company_website" name="company_website" tabindex="-1" autocomplete="off" />
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" maxlength="80" required />
+          </div>
+          <div class="form-field">
+            <label for="email">Work email</label>
+            <input type="email" id="email" name="email" maxlength="120" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label for="company">Company</label>
+            <input type="text" id="company" name="company" maxlength="100" />
+          </div>
+          <div class="form-field">
+            <label for="niche">Interested in</label>
+            <select id="niche" name="niche">
+              <option value="ai">AI Integration</option>
+              <option value="nocode">No-Code Development</option>
+              <option value="security">Cybersecurity Marketing</option>
+              <option value="other">Not sure yet</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="message">What are you trying to solve?</label>
+          <textarea id="message" name="message" rows="4" maxlength="1000" required></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary magnetic" id="leadSubmit">
+          <span>Request Consultation</span>
+        </button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ NEWSLETTER + DIGITAL PRODUCTS + AFFILIATE ============ -->
+  <section class="extras">
+    <div class="extras-grid container">
+
+      <div class="extras-card reveal-up">
+        <h3>The Brochi Brief</h3>
+        <p>A monthly note on AI integration, no-code tooling, and what's converting in cybersecurity marketing right now.</p>
+        <form class="newsletter-form" id="newsletterForm" novalidate>
+          <input type="email" name="newsletter_email" placeholder="you@company.com" maxlength="120" required aria-label="Email address" />
+          <button type="submit" class="btn btn-outline btn-small">Subscribe</button>
+        </form>
+        <p class="form-status" id="newsletterStatus" role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="extras-card reveal-up">
+        <h3>AI Readiness Playbook</h3>
+        <p>Our internal framework for scoping an AI integration in under two weeks. $39, instant download after payment.</p>
+        <a href="#pricing" class="btn btn-outline btn-small">View Pricing Plans</a>
+      </div>
+
+      <div class="extras-card reveal-up">
+        <h3>Partner Program</h3>
+        <p>Refer a client who signs a monthly plan and earn 15% of the first three months, paid out via PayPal.</p>
+        <a href="mailto:brochiagen@gmail.com?subject=Partner%20Program%20Enquiry" class="btn btn-outline btn-small">Apply by Email</a>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="footer-cta container reveal-up">
+    <h2>Ready to build what's next?</h2>
+    <a href="#contact" class="btn btn-primary magnetic"><span>Book a Consultation</span></a>
+  </div>
+
+  <div class="footer-grid container">
+    <div>
+      <a href="#top" class="logo">Bro<span>chi</span></a>
+      <p>AI integration, no-code development and cybersecurity marketing for high-growth companies.</p>
+    </div>
+    <div>
+      <h4>Navigate</h4>
+      <a href="#work">Work</a>
+      <a href="#services">Services</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <a href="mailto:brochiagen@gmail.com">brochiagen@gmail.com</a>
+      <p class="footer-note">We don't run social media accounts — email is the fastest way to reach us.</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom container">
+    <p>&copy; <span id="year"></span> Brochi. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
